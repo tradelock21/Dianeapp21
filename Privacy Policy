@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - DIANE AI Assistant</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #F5F1EB;
+            color: #2D2D2D;
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        h1 {
+            font-size: 42px;
+            color: #2D2D2D;
+            margin-bottom: 10px;
+            border-bottom: 3px solid #4CAF93;
+            padding-bottom: 20px;
+        }
+        .last-updated {
+            color: #717182;
+            font-size: 14px;
+            font-style: italic;
+            margin-bottom: 40px;
+            display: block;
+        }
+        h2 {
+            font-size: 24px;
+            color: #4CAF93;
+            margin-top: 40px;
+            margin-bottom: 15px;
+        }
+        h3 {
+            font-size: 18px;
+            color: #2D2D2D;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #4A4A4A;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+            color: #4A4A4A;
+        }
+        .highlight {
+            background: #E8F5F1;
+            border-left: 4px solid #4CAF93;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .security-box {
+            background: #FFF9E6;
+            border: 2px solid #FFB84D;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .crisis-box {
+            background: #FFE5E5;
+            border: 2px solid #FF3131;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .crisis-box h3 {
+            color: #FF3131;
+            margin-top: 0;
+        }
+        .contact-info {
+            background: #E8F5F1;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        .delete-steps {
+            background: #F8F8F8;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .delete-steps ol {
+            margin-left: 25px;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>PRIVACY POLICY</h1>
+        <span class="last-updated">Last Updated: November 2024</span>
+
+        <h2>1. INTRODUCTION</h2>
+        <p>Diane AI Assistant ("we," "us," "our," or "Company") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application (the "App").</p>
+        <p>Please read this Privacy Policy carefully. If you do not agree with our policies and practices, please do not use our App.</p>
+
+        <h2>2. INFORMATION WE COLLECT</h2>
+        
+        <h3>2.1 Information You Provide</h3>
+        <ul>
+            <li><strong>Account Information:</strong> Name, email address, phone number, and authentication credentials</li>
+            <li><strong>Profile Information:</strong> Your preferences, challenges, and wellness goals</li>
+            <li><strong>Communication Data:</strong> Messages sent through the App with our AI assistant</li>
+            <li><strong>Mental Health Data:</strong> Information about your emotional state, stress levels, anxiety triggers, and coping strategies you share with Diane</li>
+        </ul>
+
+        <h3>2.2 Information Collected Automatically</h3>
+        <ul>
+            <li><strong>Device Information:</strong> Device type, operating system, unique device identifiers</li>
+            <li><strong>Usage Data:</strong> Features accessed, time spent in app, interaction patterns</li>
+            <li><strong>Location Data:</strong> Optional weather-based location information (if enabled)</li>
+            <li><strong>Analytics:</strong> App performance, crashes, and user behavior patterns</li>
+            <li><strong>Contacts:</strong> Optional contact names (for personalization only)</li>
+        </ul>
+
+        <div class="highlight">
+            <h3>2.3 Mental Health Information</h3>
+            <p><strong>Diane is designed to support your mental wellness.</strong> Any information you share about your mental health, emotional state, or personal challenges is treated as highly sensitive personal data.</p>
+        </div>
+
+        <h2>3. HOW WE USE YOUR INFORMATION</h2>
+        <p>We use the information we collect for the following purposes:</p>
+
+        <h3>3.1 To Provide and Improve Services</h3>
+        <ul>
+            <li>Deliver personalized mental wellness support</li>
+            <li>Create your account and process transactions</li>
+            <li>Improve our AI responses and features</li>
+            <li>Fix bugs and technical issues</li>
+        </ul>
+
+        <h3>3.2 To Communicate With You</h3>
+        <ul>
+            <li>Send app updates and important notices</li>
+            <li>Respond to your inquiries</li>
+            <li>Provide customer support</li>
+            <li>Send marketing communications (with your consent)</li>
+        </ul>
+
+        <h3>3.3 To Ensure Safety</h3>
+        <ul>
+            <li>Detect and respond to crisis situations</li>
+            <li>Provide crisis resources and emergency support</li>
+            <li>Monitor for misuse or harmful behavior</li>
+            <li>Comply with legal obligations</li>
+        </ul>
+
+        <h3>3.4 To Analyze and Improve</h3>
+        <ul>
+            <li>Understand how you use the App</li>
+            <li>Develop new features and services</li>
+            <li>Conduct analytics and research</li>
+            <li>Personalize your experience</li>
+        </ul>
+
+        <h3>3.5 Legal and Safety</h3>
+        <ul>
+            <li>Comply with legal obligations</li>
+            <li>Protect our rights and property</li>
+            <li>Protect your safety and the safety of others</li>
+            <li>Respond to law enforcement requests</li>
+        </ul>
+
+        <h2>4. DATA SECURITY</h2>
+        
+        <div class="security-box">
+            <h3>4.1 Security Measures</h3>
+            <p>We implement comprehensive security measures to protect your information:</p>
+            <ul>
+                <li>End-to-end encryption for sensitive data</li>
+                <li>Secure authentication (Google Sign-In and Apple Sign-In)</li>
+                <li>Firebase secure backend infrastructure</li>
+                <li>HTTPS encryption for all data in transit</li>
+                <li>Regular security audits and updates</li>
+            </ul>
+        </div>
+
+        <h3>4.2 Mental Health Data Protection</h3>
+        <p>Mental health information receives the highest level of protection:</p>
+        <ul>
+            <li>Encrypted storage at rest</li>
+            <li>Encrypted transmission</li>
+            <li>Access limited to essential personnel only</li>
+            <li>Regular backup and disaster recovery</li>
+        </ul>
+
+        <h3>4.3 Limitations</h3>
+        <p>No security system is 100% secure. While we strive to protect your information, we cannot guarantee absolute security. Use the App at your own risk.</p>
+
+        <h2>5. DATA RETENTION</h2>
+        
+        <h3>5.1 Retention Period</h3>
+        <ul>
+            <li><strong>Active user data:</strong> Retained while account is active</li>
+            <li><strong>Inactive user data:</strong> Retained for 90 days after last login</li>
+            <li><strong>Deleted account data:</strong> Permanently deleted within 30 days of deletion request</li>
+            <li><strong>Backup data:</strong> May be retained for up to 1 year for disaster recovery</li>
+        </ul>
+
+        <h3>5.2 Data Deletion</h3>
+        <p>You can request deletion of your account and all associated data at any time through the App settings. See Section 8 for details.</p>
+
+        <h2>6. SHARING YOUR INFORMATION</h2>
+        
+        <div class="highlight">
+            <h3>6.1 We Do NOT Share</h3>
+            <p><strong>We will NEVER sell, rent, or share your personal information to third parties for marketing purposes.</strong></p>
+        </div>
+
+        <h3>6.2 We MAY Share With</h3>
+        <ul>
+            <li><strong>Service Providers:</strong> Firebase, Google Cloud (data processing only)</li>
+            <li><strong>Legal Requirements:</strong> Law enforcement, when legally required</li>
+            <li><strong>Safety:</strong> To prevent harm or emergency situations</li>
+            <li><strong>Business Transfer:</strong> In case of merger, acquisition, or bankruptcy</li>
+        </ul>
+
+        <h3>6.3 Mental Health Information</h3>
+        <p>Your mental health data is never shared except:</p>
+        <ul>
+            <li>With emergency services if you indicate immediate danger</li>
+            <li>As required by law</li>
+            <li>With your explicit written consent</li>
+        </ul>
+
+        <h2>7. YOUR RIGHTS AND CHOICES</h2>
+        
+        <h3>7.1 Access</h3>
+        <p>You have the right to access your personal data. Contact us to request a copy of your data.</p>
+
+        <h3>7.2 Correction</h3>
+        <p>You can update or correct your account information in the App settings.</p>
+
+        <h3>7.3 Deletion</h3>
+        <p>You have the right to delete your account and all associated data. See Section 8.</p>
+
+        <h3>7.4 Opt-Out</h3>
+        <p>You can opt out of marketing communications by disabling notifications in settings.</p>
+
+        <h3>7.5 Data Portability</h3>
+        <p>You can request your data in a portable format. Contact support for assistance.</p>
+
+        <h2>8. DELETE YOUR ACCOUNT</h2>
+        
+        <div class="delete-steps">
+            <h3>8.1 How to Delete Your Account</h3>
+            <ol>
+                <li>Open the App</li>
+                <li>Go to Settings</li>
+                <li>Tap "Account"</li>
+                <li>Tap "Delete Account"</li>
+                <li>Confirm your decision</li>
+                <li>Your account and all data will be deleted</li>
+            </ol>
+        </div>
+
+        <h3>8.2 What Happens After Deletion</h3>
+        <ul>
+            <li>Your account is immediately deactivated</li>
+            <li>All personal data is marked for deletion</li>
+            <li>Within 30 days, all data is permanently erased</li>
+            <li>This action cannot be undone</li>
+        </ul>
+
+        <h3>8.3 Backup Data</h3>
+        <p><strong>Note:</strong> Backup copies may exist for up to 1 year for disaster recovery purposes but will not be accessible to you.</p>
+
+        <div class="crisis-box">
+            <h2>9. CRISIS RESOURCES</h2>
+            <p><strong>If you are experiencing a mental health crisis:</strong></p>
+            <ul>
+                <li>Call <strong>988</strong> (Suicide & Crisis Lifeline) - Available 24/7</li>
+                <li>Text <strong>"HELLO"</strong> to <strong>741741</strong> (Crisis Text Line)</li>
+                <li>Call <strong>911</strong> for immediate emergency assistance</li>
+                <li>Go to your nearest emergency room</li>
+            </ul>
+            <p>Diane is NOT a substitute for professional mental health treatment. If you are in crisis, please reach out to professional services immediately.</p>
+        </div>
+
+        <h2>10. CHILDREN'S PRIVACY</h2>
+        <p>This App is not intended for children under 13 years of age. We do not knowingly collect information from children under 13. If we become aware that we have collected information from a child under 13, we will delete such information promptly.</p>
+
+        <h2>11. INTERNATIONAL USERS</h2>
+        
+        <h3>11.1 GDPR Compliance (EU Users)</h3>
+        <p>If you are located in the European Union, you have additional rights under GDPR:</p>
+        <ul>
+            <li>Right to access your data</li>
+            <li>Right to correct inaccurate data</li>
+            <li>Right to erasure (right to be forgotten)</li>
+            <li>Right to restrict processing</li>
+            <li>Right to data portability</li>
+            <li>Right to object to processing</li>
+            <li>Right to withdraw consent</li>
+        </ul>
+
+        <h3>11.2 Data Transfer</h3>
+        <p>Your information may be transferred to, stored in, and processed in countries other than your country of residence, including the United States. These countries may have data protection laws that differ from your home country.</p>
+        <p>By using the App, you consent to the transfer of your information to countries outside your country of residence, which may have different data protection rules.</p>
+
+        <h2>12. CALIFORNIA PRIVACY RIGHTS</h2>
+        <p>If you are a California resident (CCPA):</p>
+        <ul>
+            <li>You have the right to know what personal information is collected</li>
+            <li>You have the right to know whether personal information is sold or disclosed</li>
+            <li>You have the right to say no to the sale or sharing of personal information</li>
+            <li>You have the right to delete personal information</li>
+            <li>You have the right to correct inaccurate information</li>
+            <li>You have the right to opt-out of the sale of personal information</li>
+        </ul>
+        <p><strong>We do not sell personal information.</strong> To exercise your rights, contact us at the address below.</p>
+
+        <h2>13. THIRD-PARTY LINKS</h2>
+        <p>Our App may contain links to third-party websites and services. We are not responsible for the privacy practices of these third parties. Please review their privacy policies before providing any personal information.</p>
+
+        <h2>14. POLICY UPDATES</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify you of material changes by updating the "Last Updated" date and posting the new Privacy Policy in the App.</p>
+        <p>Your continued use of the App after changes indicates acceptance of the updated Privacy Policy.</p>
+
+        <div class="contact-info">
+            <h2>15. CONTACT US</h2>
+            <p>If you have questions about this Privacy Policy or our privacy practices, please contact us:</p>
+            <p>
+                <strong>Email:</strong> support@dianeapp.com<br>
+                <strong>Website:</strong> <a href="https://www.dianeapp.com" target="_blank">www.dianeapp.com</a>
+            </p>
+        </div>
+
+        <h2>16. LEGAL COMPLIANCE</h2>
+        <p>This Privacy Policy is designed to comply with:</p>
+        <ul>
+            <li>GDPR (General Data Protection Regulation)</li>
+            <li>CCPA (California Consumer Privacy Act)</li>
+            <li>Google Play Store Privacy Requirements</li>
+            <li>Apple App Store Privacy Requirements</li>
+            <li>Mental Health App Privacy Standards</li>
+        </ul>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid #E5E5E5;">
+        <p style="text-align: center; color: #717182; font-size: 14px;">© 2024 DIANE AI Assistant. All rights reserved.</p>
+    </div>
+</body>
+</html>
